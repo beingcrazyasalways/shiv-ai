@@ -1,5 +1,8 @@
 # Shiv AI — the Virtual Suryansh
 
+[![Live demo](https://img.shields.io/badge/Live%20demo-Open%20now-E9A13B?style=flat-square)](https://beingcrazyasalways.github.io/Suryansh-Portfolio/shiv.html) [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE) ![Last commit](https://img.shields.io/github/last-commit/beingcrazyasalways/shiv-ai?style=flat-square)
+
+
 **Shiv AI** is a standalone web app: an animated virtual twin of **Suryansh Thakur** ("Shiv" is his pet name) that answers questions about his skills, projects, experience and availability — by text or voice, in English and Japanese.
 
 **Live app:** https://beingcrazyasalways.github.io/Suryansh-Portfolio/shiv.html
@@ -45,4 +48,4 @@ B.Tech CSE (Cyber Security), Lovely Professional University (2026). Tech Support
 
 ## Licence
 
-Code: MIT. Voice recordings, likeness and character artwork remain © Suryansh Thakur and are not licensed for reuse.
+Code: [MIT](LICENSE). Voice recordings, likeness and character artwork remain © Suryansh Thakur and are not licensed for reuse — see [NOTICE](NOTICE).
